@@ -1,284 +1,42 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>标签: 商业分析 | 小窝</title><meta name="author" content="情欣不念"><meta name="copyright" content="情欣不念"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="一个技术博客">
-<meta property="og:type" content="website">
-<meta property="og:title" content="小窝">
-<meta property="og:url" content="https://qingxinbunian-pixel.github.io/tags/%E5%95%86%E4%B8%9A%E5%88%86%E6%9E%90/">
-<meta property="og:site_name" content="小窝">
-<meta property="og:description" content="一个技术博客">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://qingxinbunian-pixel.github.io/img/airen.webp">
-<meta property="article:author" content="情欣不念">
-<meta property="article:tag" content="博客">
-<meta property="article:tag" content="技术">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://qingxinbunian-pixel.github.io/img/airen.webp"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.ico"><link rel="canonical" href="https://qingxinbunian-pixel.github.io/tags/%E5%95%86%E4%B8%9A%E5%88%86%E6%9E%90/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="manifest" href="/manifest.json"/><meta name="msapplication-TileColor" content="#e17055"/><link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png"/><link rel="stylesheet" href="/css/index.css?v=5.5.4"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        if (!ttl) return
-        const expiry = Date.now() + ttl * 86400000
-        localStorage.setItem(key, JSON.stringify({ value, expiry }))
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return undefined
-        const { value, expiry } = JSON.parse(itemStr)
-        if (Date.now() > expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return value
-      }
-    }
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商业分析 · 情欣不念的小窝</title>
+<meta name="description" content="情欣不念的个人作品集与技术博客，记录不念助手、云桥、智能体协作和 AI 图文创作。"><meta name="author" content="情欣不念">
+<link rel="canonical" href="https://qingxinbunian-pixel.github.io/tags/%E5%95%86%E4%B8%9A%E5%88%86%E6%9E%90/">
+<meta property="og:title" content="商业分析 · 情欣不念的小窝"><meta property="og:description" content="情欣不念的个人作品集与技术博客，记录不念助手、云桥、智能体协作和 AI 图文创作。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://qingxinbunian-pixel.github.io/tags/%E5%95%86%E4%B8%9A%E5%88%86%E6%9E%90/">
 
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
-        const script = document.createElement('script')
-        script.src = url
-        script.async = true
-        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
-        script.onload = script.onreadystatechange = () => {
-          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
-        }
-        script.onerror = reject
-        document.head.appendChild(script)
-      }),
-      getCSS: (url, id) => new Promise((resolve, reject) => {
-        const link = document.createElement('link')
-        link.rel = 'stylesheet'
-        link.href = url
-        if (id) link.id = id
-        link.onload = link.onreadystatechange = () => {
-          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
-        }
-        link.onerror = reject
-        document.head.appendChild(link)
-      }),
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!true && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
-  
-      
-      const activateDarkMode = () => {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
-        }
-      }
+<meta property="og:image" content="https://qingxinbunian-pixel.github.io/umi/coast.webp">
+<link rel="icon" href="/umi/plane.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#eaf6ff">
 
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
+<script>try{document.documentElement.dataset.color=localStorage.getItem('umi-color')||'light'}catch{}</script>
+<link rel="stylesheet" href="/umi/site.css"><script defer src="/umi/site.js"></script>
+<meta name="generator" content="Hexo 8.1.1"></head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="shell bar">
+<a href="/" class="logo"><img src="/umi/plane.svg" width="37" height="37" alt=""><span>情欣不念的小窝</span></a>
+<nav id="menu" aria-label="主导航"><a href="/" >首页</a><a href="/projects/" >作品集</a><a href="/archives/" aria-current="page">文章</a><a href="/gallery/" >画廊</a><a href="/about/" >关于我</a></nav>
+<div class="actions">
+<button type="button" aria-label="搜索全站" title="搜索文章（/）" id="search"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM17 17l5 5"/></svg></button>
+<button type="button" aria-label="切换明暗主题" id="mode" title="切换明暗主题"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 10.8 11Z"/></svg><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<a class="gh" href="https://github.com/qingxinbunian-pixel" aria-label="GitHub 主页" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="23" height="23"><path d="M12 .7A11.55 11.55 0 008.35 23.2c.58.11.79-.25.79-.56v-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.27.73-1.56-2.57-.29-5.27-1.28-5.27-5.71 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.19 1.18a11 11 0 015.82 0c2.21-1.49 3.18-1.18 3.18-1.18.64 1.59.24 2.77.12 3.06a4.45 4.45 0 011.2 3.1c0 4.44-2.7 5.42-5.28 5.71.41.36.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.55 11.55 0 0012 .7Z"/></svg></a>
+<button type="button" aria-expanded="false" aria-controls="menu" id="hamb" aria-label="菜单"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></div></header>
+<main id="main">
+<div class="shell section"><div class="lead"><small>WRITING</small><h1>标签 · 商业分析</h1><div class="chips"><a href="/archives/">所有文章 · 37</a><a href="/tags/">标签索引</a><a href="/categories/">文章分类</a><button data-search>搜一搜 <svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM17 17l5 5"/></svg></button></div></div>
 
-      const theme = saveToLocal.get('theme')
-    
-          const hour = new Date().getHours()
-          const isNight = hour <= 6 || hour >= 18
-          if (theme === undefined) isNight ? activateDarkMode() : activateLightMode()
-          else theme === 'light' ? activateLightMode() : activateDarkMode()
-        
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
-    
-      
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-  
-    })()
-  </script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
-  translate: undefined,
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":true},
-  copy: {
-    success: '复制成功',
-    error: '复制失败',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#e17055","bgDark":"#2d3436","position":"bottom-left"},
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: true,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: false,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: '标签: 商业分析',
-  isHighlightShrink: false,
-  isToc: false,
-  pageType: 'tag'
-}</script><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/xing.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/style.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"><meta name="generator" content="Hexo 8.1.1"></head><body><div class="bg-animation" id="web_bg" style="background-image: url(/img/xingkong.webp);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/airen.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">37</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">96</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">18</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> Tags</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> About</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> Friends</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page fixed" id="page-header" style="background-image: url(/img/anime-azusa.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">小窝</span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> Tags</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> About</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> Friends</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">商业分析</h1></div></header><main class="layout" id="content-inner"><div id="tag"><div class="article-sort-title">标签 - 商业分析</div><div class="article-sort"><div class="article-sort-item year">2026</div><div class="article-sort-item"><a class="article-sort-item-img" href="/draft-Anthropic%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89IPO-2026-10-01/" title="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-nilou.webp" alt="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-10-01T13:00:00.000Z" title="发表于 2026-10-01 21:00:00">2026-10-01</time></div><a class="article-sort-item-title" href="/draft-Anthropic%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89IPO-2026-10-01/" title="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注">人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注</a></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/airen.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">情欣不念</div><div class="author-info-description">记录学习与生活 · 探索 AI 智能体世界</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">37</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">96</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">18</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/qingxinbunian-pixel"><i class="fab fa-github"></i><span>关注我</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/qingxinbunian-pixel" target="_blank" title="GitHub"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="mailto:qingxinbunian@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a><a class="social-icon" href="/atom.xml" target="_blank" title="RSS"><i class="fas fa-rss" style="color: #e17055;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">🏠 欢迎来到小窝～ 这里记录 AI 智能体与自动化工作流的成长之旅 ♪</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/draft-DeepSeek-DSec-Agent%E8%AE%AD%E7%BB%83%E6%B2%99%E7%9B%92%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD-2026-10-03/" title="DeepSeek DSec：为大规模 Agent 训练打造的沙盒基础设施"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-nilou.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="DeepSeek DSec：为大规模 Agent 训练打造的沙盒基础设施"/></a><div class="content"><a class="title" href="/draft-DeepSeek-DSec-Agent%E8%AE%AD%E7%BB%83%E6%B2%99%E7%9B%92%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD-2026-10-03/" title="DeepSeek DSec：为大规模 Agent 训练打造的沙盒基础设施">DeepSeek DSec：为大规模 Agent 训练打造的沙盒基础设施</a><time datetime="2026-10-03T14:00:00.000Z" title="发表于 2026-10-03 22:00:00">2026-10-03</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/draft-%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%BF%E7%94%A8%E6%99%BA%E8%83%BD%E4%BD%93%E4%BB%8E%E4%BC%9A%E5%90%AF%E5%8A%A8%E5%88%B0%E8%87%AA%E6%88%91%E8%B0%83%E8%AF%95-2026-10-02/" title="计算机使用智能体：从「会启动」到「自我调试」"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-nilou.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="计算机使用智能体：从「会启动」到「自我调试」"/></a><div class="content"><a class="title" href="/draft-%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%BF%E7%94%A8%E6%99%BA%E8%83%BD%E4%BD%93%E4%BB%8E%E4%BC%9A%E5%90%AF%E5%8A%A8%E5%88%B0%E8%87%AA%E6%88%91%E8%B0%83%E8%AF%95-2026-10-02/" title="计算机使用智能体：从「会启动」到「自我调试」">计算机使用智能体：从「会启动」到「自我调试」</a><time datetime="2026-10-02T13:45:00.000Z" title="发表于 2026-10-02 21:45:00">2026-10-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/draft-Gemini-4-Argon-1M%E8%BE%93%E5%87%BA%E4%B8%8E%E4%BB%B7%E6%A0%BC%E6%88%98-2026-10-02/" title="Gemini 4 Argon 发布：1M token 输出与「单价减半、消耗翻倍」的算账逻辑"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-scenery.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Gemini 4 Argon 发布：1M token 输出与「单价减半、消耗翻倍」的算账逻辑"/></a><div class="content"><a class="title" href="/draft-Gemini-4-Argon-1M%E8%BE%93%E5%87%BA%E4%B8%8E%E4%BB%B7%E6%A0%BC%E6%88%98-2026-10-02/" title="Gemini 4 Argon 发布：1M token 输出与「单价减半、消耗翻倍」的算账逻辑">Gemini 4 Argon 发布：1M token 输出与「单价减半、消耗翻倍」的算账逻辑</a><time datetime="2026-10-02T13:30:00.000Z" title="发表于 2026-10-02 21:30:00">2026-10-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/draft-Anthropic%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89IPO-2026-10-01/" title="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-nilou.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注"/></a><div class="content"><a class="title" href="/draft-Anthropic%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89IPO-2026-10-01/" title="人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注">人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注</a><time datetime="2026-10-01T13:00:00.000Z" title="发表于 2026-10-01 21:00:00">2026-10-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/draft-OpenAI-DevDay-%E5%B8%B8%E9%A9%BB%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%B9%B3%E5%8F%B0%E7%BB%8F%E6%B5%8E%E5%AD%A6-2026-10-01/" title="OpenAI DevDay 2026：没有新旗舰，只有常驻智能体与平台经济学"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/anime-topaz.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="OpenAI DevDay 2026：没有新旗舰，只有常驻智能体与平台经济学"/></a><div class="content"><a class="title" href="/draft-OpenAI-DevDay-%E5%B8%B8%E9%A9%BB%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%B9%B3%E5%8F%B0%E7%BB%8F%E6%B5%8E%E5%AD%A6-2026-10-01/" title="OpenAI DevDay 2026：没有新旗舰，只有常驻智能体与平台经济学">OpenAI DevDay 2026：没有新旗舰，只有常驻智能体与平台经济学</a><time datetime="2026-10-01T13:00:00.000Z" title="发表于 2026-10-01 21:00:00">2026-10-01</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
-            <i class="fas fa-folder-open"></i>
-            <span>分类</span>
-            <a class="card-more-btn" href="/categories/" title="查看更多">
-      <i class="fas fa-angle-right"></i></a>
-          </div>
-          <ul class="card-category-list" id="aside-cat-list">
-            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI/"><span class="card-category-list-name">AI</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E5%89%8D%E7%BA%BF/"><span class="card-category-list-name">AI 前线</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E5%AE%9E%E8%B7%B5/"><span class="card-category-list-name">AI 实践</span><span class="card-category-list-count">4</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E5%BC%80%E5%8F%91%E5%AE%9E%E8%B7%B5/"><span class="card-category-list-name">AI 开发实践</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E7%A0%94%E7%A9%B6/"><span class="card-category-list-name">AI 研究</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E8%A7%82%E5%AF%9F/"><span class="card-category-list-name">AI 观察</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI%E5%89%8D%E6%B2%BF/"><span class="card-category-list-name">AI前沿</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI%E5%AD%A6%E4%B9%A0/"><span class="card-category-list-name">AI学习</span><span class="card-category-list-count">1</span></a></li>
-          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/ai/" style="font-size: 1.1em; color: #999">ai</a> <a href="/tags/%E6%AF%8F%E6%97%A5%E5%9B%9E%E9%A1%BE/" style="font-size: 1.1em; color: #999">每日回顾</a> <a href="/tags/AI-Agent/" style="font-size: 1.37em; color: #99a4b2">AI Agent</a> <a href="/tags/%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B/" style="font-size: 1.3em; color: #99a1ac">开源模型</a> <a href="/tags/optimization/" style="font-size: 1.1em; color: #999">optimization</a> <a href="/tags/AGI/" style="font-size: 1.17em; color: #999c9f">AGI</a> <a href="/tags/Goal-Coding/" style="font-size: 1.1em; color: #999">Goal Coding</a> <a href="/tags/%E7%BC%96%E7%A0%81%E5%85%A5%E5%8F%A3/" style="font-size: 1.1em; color: #999">编码入口</a> <a href="/tags/%E6%9C%AC%E5%9C%B0AI/" style="font-size: 1.1em; color: #999">本地AI</a> <a href="/tags/%E6%A1%8C%E9%9D%A2%E5%BC%80%E5%8F%91/" style="font-size: 1.1em; color: #999">桌面开发</a> <a href="/tags/DeepMind/" style="font-size: 1.1em; color: #999">DeepMind</a> <a href="/tags/autonomy/" style="font-size: 1.1em; color: #999">autonomy</a> <a href="/tags/ai-learning/" style="font-size: 1.1em; color: #999">ai-learning</a> <a href="/tags/%E4%BB%A3%E7%90%86%E6%A1%86%E6%9E%B6/" style="font-size: 1.1em; color: #999">代理框架</a> <a href="/tags/%E6%B7%B1%E5%BA%A6%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/" style="font-size: 1.1em; color: #999">深度不确定性</a> <a href="/tags/%E5%8F%8D%E9%A6%88%E9%97%AD%E7%8E%AF/" style="font-size: 1.1em; color: #999">反馈闭环</a> <a href="/tags/Kimi-Code/" style="font-size: 1.17em; color: #999c9f">Kimi Code</a> <a href="/tags/Agent/" style="font-size: 1.37em; color: #99a4b2">Agent</a> <a href="/tags/Loopcraft/" style="font-size: 1.1em; color: #999">Loopcraft</a> <a href="/tags/%E5%B0%8F%E7%BA%A2%E4%B9%A6/" style="font-size: 1.1em; color: #999">小红书</a> <a href="/tags/Tauri/" style="font-size: 1.1em; color: #999">Tauri</a> <a href="/tags/Gemini/" style="font-size: 1.1em; color: #999">Gemini</a> <a href="/tags/%E6%99%BA%E8%83%BD%E4%BD%93/" style="font-size: 1.23em; color: #999ea6">智能体</a> <a href="/tags/AI/" style="font-size: 1.5em; color: #99a9bf">AI</a> <a href="/tags/OpenCLI/" style="font-size: 1.17em; color: #999c9f">OpenCLI</a> <a href="/tags/RL/" style="font-size: 1.1em; color: #999">RL</a> <a href="/tags/ai-agent/" style="font-size: 1.1em; color: #999">ai-agent</a> <a href="/tags/Claude-Code/" style="font-size: 1.3em; color: #99a1ac">Claude Code</a> <a href="/tags/%E8%A1%8C%E4%B8%9A%E5%88%86%E6%9E%90/" style="font-size: 1.1em; color: #999">行业分析</a> <a href="/tags/AI%E7%BC%96%E7%A8%8B/" style="font-size: 1.43em; color: #99a6b9">AI编程</a> <a href="/tags/%E5%B7%A5%E5%85%B7%E9%80%89%E5%9E%8B/" style="font-size: 1.1em; color: #999">工具选型</a> <a href="/tags/AI%E5%B7%A5%E4%BD%9C%E6%B5%81/" style="font-size: 1.1em; color: #999">AI工作流</a> <a href="/tags/%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F/" style="font-size: 1.17em; color: #999c9f">商业模式</a> <a href="/tags/%E7%A8%8B%E5%BA%8F%E5%91%98/" style="font-size: 1.1em; color: #999">程序员</a> <a href="/tags/cs-essentials/" style="font-size: 1.1em; color: #999">cs-essentials</a> <a href="/tags/Three-js/" style="font-size: 1.1em; color: #999">Three.js</a> <a href="/tags/vibe-coding/" style="font-size: 1.17em; color: #999c9f">vibe-coding</a> <a href="/tags/%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E5%8D%8F%E4%BD%9C/" style="font-size: 1.1em; color: #999">多智能体协作</a> <a href="/tags/agent/" style="font-size: 1.1em; color: #999">agent</a> <a href="/tags/%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C/" style="font-size: 1.1em; color: #999">内容创作</a></div></div><div class="card-widget card-archives">
-    <div class="item-headline">
-      <i class="fas fa-archive"></i>
-      <span>归档</span>
-      
-    </div>
-  
-    <ul class="card-archive-list">
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/10/">
-            <span class="card-archive-list-date">
-              十月 2026
-            </span>
-            <span class="card-archive-list-count">5</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/09/">
-            <span class="card-archive-list-date">
-              九月 2026
-            </span>
-            <span class="card-archive-list-count">10</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/08/">
-            <span class="card-archive-list-date">
-              八月 2026
-            </span>
-            <span class="card-archive-list-count">5</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/07/">
-            <span class="card-archive-list-date">
-              七月 2026
-            </span>
-            <span class="card-archive-list-count">7</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/06/">
-            <span class="card-archive-list-date">
-              六月 2026
-            </span>
-            <span class="card-archive-list-count">6</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/05/">
-            <span class="card-archive-list-date">
-              五月 2026
-            </span>
-            <span class="card-archive-list-count">3</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/1970/01/">
-            <span class="card-archive-list-date">
-              一月 1970
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-    </ul>
-  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">37</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">39.1k</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-11-16T10:29:29.194Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer" style="background-image: url(/img/anime-scenery.webp);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 By 情欣不念</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.4</a></span></div><div class="footer_custom_text">❤ 用心记录每一天</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.4"></script><script src="/js/main.js?v=5.5.4"></script><script src="https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"></div><script src="/js/project.js"></script><script src="/js/splash.js"></script><script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script><script src="https://cdn.jsdelivr.net/npm/pangu@4.0.7/dist/browser/pangu.min.js"></script><script src="/js/enhance.js"></script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(e){console.warn('SW 注册失败:',e)})})}</script><canvas class="fireworks" mobile="false"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script id="canvas_nest" defer="defer" color="0,0,255" opacity="0.7" zIndex="-1" count="99" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-nest.min.js"></script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/click-heart.min.js" async="async" mobile="false"></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
-  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+<div class="rows"><a class="row" href="/draft-Anthropic%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89IPO-2026-10-01/"><time>2026.10.01</time><strong>人类历史上第一个存在主义 IPO：Anthropic 的 5180 亿美元信仰赌注</strong><em>AI行业</em><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 
-  window.pjax = new Pjax({
-    elements: 'a:not([target="_blank"])',
-    selectors: pjaxSelectors,
-    cacheBust: false,
-    analytics: false,
-    scrollRestoration: false
-  })
+</div>
 
-  const triggerPjaxFn = (val) => {
-    if (!val) return
-    Object.values(val).forEach(fn => {
-      try {
-        fn()
-      } catch (err) {
-        console.debug('Pjax callback failed:', err)
-      }
-    })
-  }
-
-  document.addEventListener('pjax:send', () => {
-    // removeEventListener
-    btf.removeGlobalFnEvent('pjaxSendOnce')
-    btf.removeGlobalFnEvent('themeChange')
-
-    // reset readmode
-    const $bodyClassList = document.body.classList
-    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
-
-    triggerPjaxFn(window.globalFn.pjaxSend)
-  })
-
-  document.addEventListener('pjax:complete', () => {
-    btf.removeGlobalFnEvent('pjaxCompleteOnce')
-    document.querySelectorAll('script[data-pjax]').forEach(item => {
-      const newScript = document.createElement('script')
-      const content = item.text || item.textContent || item.innerHTML || ""
-      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
-      newScript.appendChild(document.createTextNode(content))
-      item.parentNode.replaceChild(newScript, item)
-    })
-
-    triggerPjaxFn(window.globalFn.pjaxComplete)
-  })
-
-  document.addEventListener('pjax:error', e => {
-    if (e.request.status === 404) {
-      true
-        ? pjax.loadUrl('/404')
-        : window.location.href = e.request.responseURL
-    }
-  })
-})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.4"></script></div></div></body></html>
+</main>
+<footer><div class="shell foot"><div><a href="/" class="logo"><img src="/umi/plane.svg" width="28" height="28" alt="">情欣不念的小窝</a><p>© 2026 情欣不念 · Hexo / Umi</p></div><div class="footer-nav">
+<a href="/archives/">归档</a><a href="/tags/">标签</a><a href="/categories/">分类</a><a href="/link/">友链</a><a target="_blank" rel="noopener" href="https://github.com/qingxinbunian-pixel">GitHub</a></div></div></footer>
+<dialog id="finder" aria-label="搜索作品与文章"><form method="dialog"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM17 17l5 5"/></svg><input type="search" id="keywords" autofocus autocomplete="off" aria-label="搜索" placeholder="搜索作品、文章或标签…"><button aria-label="关闭搜索"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><p role="status"></p><div id="results"></div></dialog>
+<dialog id="zoom" aria-label="大图预览"><button aria-label="关闭大图"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt="作品预览"></dialog>
+<button id="up" aria-label="回到顶部" hidden><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</body></html>
